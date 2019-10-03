@@ -45,3 +45,8 @@ Peyton implemented the exit command.
 
 ### October 3, 2019
 Peyton merged all functioning branches into the master branch
+
+
+
+
+Written by: Sam Atkinson
