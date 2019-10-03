@@ -1,3 +1,5 @@
+Written by: Sam Atkinson
+
 ###  September 25, 2019: 
 Peyton and Ryan committed Rules.g4 which is a combination of Ryan's query commands and Peyton's parser rules for the database system.
 
@@ -48,5 +50,3 @@ Peyton merged all functioning branches into the master branch
 
 
 
-
-Written by: Sam Atkinson
