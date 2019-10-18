@@ -80,7 +80,7 @@ Some formatting was done to the outputs to look nice
 
 ### October 18, 2019
 
-####**FINISHED PROJECT 1 BABYYYYYYY WOOOOOOOOOOOOOOOOO**
+**FINISHED PROJECT 1 BABYYYYYYY WOOOOOOOOOOOOOOOOO**
 
 
 
