@@ -48,5 +48,41 @@ Peyton implemented the exit command.
 ### October 3, 2019
 Peyton merged all functioning branches into the master branch
 
+### October 10, 2019
+Peyton added a Data folder and the databaseparser to parse the JSON 
+
+### October 11, 2019
+Ryan committed the query() function and updated parser rules
+
+### October 12, 2019
+Peyton committed string sanitization for the JSON input
+
+Sam started on a local implementation of the GUI
+
+### October 14, 2019
+Ryan committed the implementation of query 3
+
+Kelvin committed the implementation of query 1 and 4
+
+Sam committed the full implementation of the GUI with marked spots for query function implementation
+
+Nikolai committed query 5 implementation
+
+### October 15, 2019
+
+Nikolai committed the query 2 implementation
+
+### October 16, 2019
+
+The whole team fixed each GUI query function call to return the correct output
+
+Some formatting was done to the outputs to look nice
+
+### October 18, 2019
+
+FINISHED PROJECT 1 BABYYYYYYY WOOOOOOOOOOOOOOOOO
+
+
+
 
 
